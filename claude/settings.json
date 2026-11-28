@@ -79,7 +79,8 @@
     "ponytail@ponytail": false,
     "andrej-karpathy-skills@karpathy-skills": false,
     "humanizer@humanizer": true,
-    "egm@egm": true
+    "egm@egm": true,
+    "last30days@last30days-skill": true
   },
   "extraKnownMarketplaces": {
     "anthropic-agent-skills": {
@@ -233,6 +234,13 @@
       "source": {
         "source": "github",
         "repo": "google/elephant-goldfish-model"
+      },
+      "autoUpdate": true
+    },
+    "last30days-skill": {
+      "source": {
+        "source": "github",
+        "repo": "mvanhorn/last30days-skill"
       },
       "autoUpdate": true
     }
