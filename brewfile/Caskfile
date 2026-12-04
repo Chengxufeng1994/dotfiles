@@ -1,16 +1,40 @@
+# Fonts
 cask "font-fira-code"
-cask "font-meslo-lg-nerd-font"
 cask "font-fira-code-nerd-font"
+cask "font-meslo-lg-nerd-font"
 
-cask "antigravity"
+# Browsers
 cask "google-chrome"
-cask "iterm2"
-cask "ghostty"
-cask "obsidian"
-cask "postman"
-cask "spotify"
-cask "visual-studio-code"
-cask "jordanbaird-ice"
 
+# Development
+cask "apidog"
+cask "datagrip"
+cask "postman"
+cask "visual-studio-code"
+cask "vagrant"
+
+# Terminals
+cask "ghostty"
+cask "iterm2"
+
+# AI tools
 cask "chatgpt"
 cask "claude"
+cask "claude-code@latest"
+cask "herdr-app"
+cask "openusage"
+
+# Productivity / Storage
+cask "google-drive"
+cask "jordanbaird-ice"
+cask "obsidian"
+
+# Media
+cask "spotify"
+
+# Containers
+cask "orbstack"
+
+# Docker Sandboxes
+tap "docker/tap"
+cask "docker/tap/sbx"
