@@ -72,16 +72,16 @@ brew "jandedobbeleer/oh-my-posh/oh-my-posh"
 brew "tmux"                # 多窗格終端
 brew "tmux-mem-cpu-load"   # 顯示系統負載的 tmux 插件
 brew "neovim"              # 現代化 Vim
-brew "starship"            # 現代化 prompt
+# brew "starship"            # 現代化 prompt
 brew "thefuck"             # 自動修正上一個錯誤指令
 
 # ============================================================
 # 🧪 Testing / Benchmark
 # ============================================================
 brew "k6"                  # 負載測試
-brew "hey"                 # HTTP 壓測工具
-brew "vegeta"              # HTTP 壓測 / 負載測試
-brew "wrk"                 # 高性能 HTTP 壓測工具
+# brew "hey"                 # HTTP 壓測工具
+# brew "vegeta"              # HTTP 壓測 / 負載測試
+# brew "wrk"                 # 高性能 HTTP 壓測工具
 brew "websocat"            # WebSocket CLI 工具
 
 # ============================================================
