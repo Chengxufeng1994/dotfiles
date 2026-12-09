@@ -17,6 +17,18 @@
           }
         ]
       }
+    ],
+    "SessionStart": [
+      {
+        "matcher": "^(startup|resume|clear|compact|fork)$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash '/home/benny/.claude/hooks/herdr-agent-state.sh' session",
+            "timeout": 10
+          }
+        ]
+      }
     ]
   },
   "worktree": {
@@ -45,7 +57,6 @@
     "explanatory-output-style@anthropic-plugin-directory": true,
     "figma@claude-plugins-official": true,
     "cloudflare@cloudflare": true,
-    "redis-development@redis": true,
     "obsidian@obsidian-skills": true,
     "claude-hud@claude-hud": true,
     "agent-skills@addy-agent-skills": true,
@@ -228,11 +239,15 @@
   "modelSettings": {
     "claude-opus-5-5": {
       "effortLevel": "medium"
+    },
+    "claude-fable-5-2": {
+      "effortLevel": "medium"
     }
   },
   "autoMemoryEnabled": true,
   "skipDangerousModePermissionPrompt": true,
   "editorMode": "vim",
+  "remoteControlAtStartup": true,
   "agentPushNotifEnabled": true,
   "feedbackSurveyState": {
     "lastShownTime": 1754086595077
