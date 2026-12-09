@@ -1,6 +1,6 @@
 ---
-name: clarify-loop
-description: 需求澄清迭代循環。當使用者說「幫我澄清」、「clarify」、「clarify-loop」、「釐清需求」時觸發，
+name: clarify
+description: 需求澄清迭代循環。當使用者說「幫我澄清」、「clarify」、「釐清需求」時觸發，
   或當問題、需求描述模糊不清時主動觸發。透過一問一答（每次一題＋多選選項＋推薦答案，最多 5 題）收集足夠資訊，
   產出清楚的需求摘要並記錄 session。支援多輪迭代：每輪結束後可帶入新的 spec 繼續下一輪。
 ---
