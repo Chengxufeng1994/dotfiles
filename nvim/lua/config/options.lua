@@ -202,6 +202,8 @@ vim.g.lazyvim_python_ruff = "ruff"
 vim.g.lazyvim_rust_diagnostics = "rust-analyzer"
 -- Use the snacks picker (install_version 7 would otherwise default to fzf-lua)
 vim.g.lazyvim_picker = "snacks"
+-- Use the snacks file explorer (install_version 7 would otherwise default to nvim-tree)
+vim.g.lazyvim_explorer = "snacks"
 -- Show AI suggestions (Copilot) in the completion menu instead of ghost text
 vim.g.ai_cmp = true
 
