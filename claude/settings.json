@@ -42,36 +42,38 @@
   },
   "enabledPlugins": {
     "aws-core@claude-plugins-official": true,
-    "claude-code-setup@claude-plugins-official": true,
     "claude-md-management@claude-plugins-official": true,
     "gopls-lsp@claude-plugins-official": true,
     "pyright-lsp@claude-plugins-official": true,
     "rust-analyzer-lsp@claude-plugins-official": true,
     "typescript-lsp@claude-plugins-official": true,
-    "commit-commands@anthropic-plugin-directory": true,
-    "code-review-anthropics@anthropic-plugin-directory": false,
-    "feature-dev@anthropic-plugin-directory": false,
-    "pr-review-toolkit@anthropic-plugin-directory": false,
-    "skill-creator@anthropic-plugin-directory": true,
-    "session-report@anthropic-plugin-directory": true,
-    "explanatory-output-style@anthropic-plugin-directory": true,
     "figma@claude-plugins-official": true,
-    "cloudflare@cloudflare": true,
-    "obsidian@obsidian-skills": true,
-    "claude-hud@claude-hud": true,
-    "agent-skills@addy-agent-skills": true,
-    "mattpocock-skills@mattpocock": true,
-    "superpowers@superpowers-marketplace": false,
-    "planning-with-files@planning-with-files": false,
-    "understand-anything@understand-anything": false,
-    "cc-skills-golang@samber": true,
-    "modern-go-guidelines@goland-claude-marketplace": true,
-    "codex@openai-codex": true,
-    "ponytail@ponytail": false,
+    "pr-review-toolkit@claude-plugins-official": true,
+    "claude-code-setup@claude-plugins-official": true,
+    "code-simplifier@claude-plugins-official": true,
+    "code-review@claude-plugins-official": true,
+    "explanatory-output-style@claude-plugins-official": true,
+    "feature-dev@claude-plugins-official": true,
+    "session-report@claude-plugins-official": true,
+    "skill-creator@claude-plugins-official": true,
     "andrej-karpathy-skills@karpathy-skills": false,
+    "agent-skills@addy-agent-skills": true,
+    "cc-skills-golang@samber": true,
+    "claude-hud@claude-hud": true,
+    "cloudflare@cloudflare": true,
+    "codex@openai-codex": true,
+    "diagram-design@diagram-design": true,
+    "obsidian@obsidian-skills": true,
     "humanizer@humanizer": true,
     "egm@egm": true,
-    "last30days@last30days-skill": true
+    "mattpocock-skills@mattpocock": true,
+    "modern-go-guidelines@goland-claude-marketplace": true,
+    "superpowers@superpowers-marketplace": false,
+    "planning-with-files@planning-with-files": false,
+    "ponytail@ponytail": false,
+    "understand-anything@understand-anything": false,
+    "last30days@last30days-skill": true,
+    "commit-commands@claude-plugins-official": true
   },
   "extraKnownMarketplaces": {
     "anthropic-agent-skills": {
@@ -81,10 +83,10 @@
       },
       "autoUpdate": true
     },
-    "claude-community": {
+    "addy-agent-skills": {
       "source": {
         "source": "github",
-        "repo": "anthropics/claude-plugins-community"
+        "repo": "addyosmani/agent-skills"
       },
       "autoUpdate": true
     },
@@ -99,8 +101,7 @@
       "source": {
         "source": "github",
         "repo": "obra/superpowers-marketplace"
-      },
-      "autoUpdate": true
+      }
     },
     "compound-engineering-plugin": {
       "source": {
@@ -113,13 +114,6 @@
       "source": {
         "source": "github",
         "repo": "OthmanAdi/planning-with-files"
-      },
-      "autoUpdate": true
-    },
-    "addy-agent-skills": {
-      "source": {
-        "source": "github",
-        "repo": "addyosmani/agent-skills"
       },
       "autoUpdate": true
     },
@@ -193,20 +187,6 @@
       },
       "autoUpdate": true
     },
-    "impeccable": {
-      "source": {
-        "source": "github",
-        "repo": "pbakaus/impeccable"
-      },
-      "autoUpdate": true
-    },
-    "ui-ux-pro-max-skill": {
-      "source": {
-        "source": "github",
-        "repo": "nextlevelbuilder/ui-ux-pro-max-skill"
-      },
-      "autoUpdate": true
-    },
     "karpathy-skills": {
       "source": {
         "source": "github",
@@ -234,6 +214,12 @@
         "repo": "mvanhorn/last30days-skill"
       },
       "autoUpdate": true
+    },
+    "diagram-design": {
+      "source": {
+        "source": "github",
+        "repo": "cathrynlavery/diagram-design"
+      }
     }
   },
   "modelSettings": {
