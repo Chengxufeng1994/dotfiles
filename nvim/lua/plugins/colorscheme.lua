@@ -20,11 +20,27 @@ return {
     },
   },
 
+  -- catppuccin (base spec + integrations come from LazyVim)
+  {
+    "catppuccin/nvim",
+    name = "catppuccin",
+    opts = {
+      flavour = "macchiato",
+      custom_highlights = function(c)
+        -- 自訂 mini.cursorword 高亮，讓效果更明顯
+        return {
+          MiniCursorword = { bg = c.surface0, style = { "underline" } },
+          MiniCursorwordCurrent = { bg = c.surface0, style = { "underline" } },
+        }
+      end,
+    },
+  },
+
   -- Configure LazyVim to load catppuccin
   {
     "LazyVim/LazyVim",
     opts = {
-      colorscheme = "tokyonight",
+      colorscheme = "catppuccin-macchiato",
     },
   },
 }
