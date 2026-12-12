@@ -185,11 +185,6 @@ vim.filetype.add({
 --------------------------------------------------------------------------------
 -- LazyVim
 --------------------------------------------------------------------------------
--- LazyVim completion engine to use.
--- Can be one of: nvim-cmp, blink.cmp
--- Leave it to "auto" to automatically use the completion engine
--- enabled with `:LazyExtras`
-vim.g.lazyvim_cmp = "nvim-cmp"
 -- LSP Server to use for Python.
 -- Set to "basedpyright" to use basedpyright instead of pyright.
 vim.g.lazyvim_python_lsp = "pyright"
