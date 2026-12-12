@@ -20,4 +20,14 @@ return {
       },
     },
   },
+
+  -- Let blink own insert-mode <C-k> (toggle signature). LazyVim's LSP map steals it
+  -- whenever a server attaches after blink set its buffer keymaps. Append via a
+  -- function: a `servers["*"].keys` table would replace every default LSP key.
+  {
+    "neovim/nvim-lspconfig",
+    opts = function(_, opts)
+      table.insert(opts.servers["*"].keys, { "<c-k>", false, mode = "i" })
+    end,
+  },
 }
