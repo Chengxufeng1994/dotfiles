@@ -46,7 +46,7 @@
     "skill-creator@claude-plugins-official": true,
     "andrej-karpathy-skills@karpathy-skills": false,
     "agent-skills@addy-agent-skills": true,
-    "cc-skills-golang@samber": true,
+    "cc-skills-golang@samber": false,
     "claude-hud@claude-hud": true,
     "cloudflare@cloudflare": true,
     "codex@openai-codex": true,
