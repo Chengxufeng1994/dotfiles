@@ -6,6 +6,9 @@
   },
   "includeCoAuthoredBy": false,
   "model": "opus",
+  "permissions": {
+    "defaultMode": "auto"
+  },
   "hooks": {
     "PreToolUse": [
       {
