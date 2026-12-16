@@ -1,26 +1,9 @@
 {
   "mcpServers": {
-    "memory": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "@modelcontextprotocol/server-memory"
-      ],
-      "description": "Persistent memory across sessions"
-    },
     "exa": {
       "type": "http",
       "url": "https://mcp.exa.ai/mcp",
       "description": "Web search and page fetch"
-    },
-    "fetch": {
-      "command": "docker",
-      "args": [
-        "run",
-        "-i",
-        "--rm",
-        "mcp/fetch"
-      ]
     },
     "firecrawl": {
       "type": "http",
@@ -79,14 +62,6 @@
       ],
       "description": "Browser automation with Playwright"
     },
-    "sequential-thinking": {
-      "command": "npx",
-      "args": [
-        "-y",
-        "@modelcontextprotocol/server-sequential-thinking"
-      ],
-      "description": "Chain-of-thought reasoning"
-    },
     "serena": {
       "command": "uvx",
       "args": [
@@ -126,7 +101,7 @@
     },
     "atlassian": {
       "type": "http",
-      "url": "https://mcp.atlassian.com/v1/mcp"
+      "url": "https://mcp.atlassian.com/v2/mcp"
     }
   },
   "_comments": {
