@@ -8,10 +8,18 @@
       ],
       "description": "Persistent memory across sessions"
     },
+    "exa": {
+      "type": "http",
+      "url": "https://mcp.exa.ai/mcp",
+      "description": "Web search and page fetch"
+    },
     "fetch": {
-      "command": "uvx",
+      "command": "docker",
       "args": [
-        "mcp-server-fetch"
+        "run",
+        "-i",
+        "--rm",
+        "mcp/fetch"
       ]
     },
     "firecrawl": {
@@ -20,8 +28,8 @@
       "description": "Web scraping, crawling, search, and content extraction"
     },
     "context7": {
-      "type": "sse",
-      "url": "https://mcp.context7.com/sse",
+      "type": "http",
+      "url": "https://mcp.context7.com/mcp",
       "headers": {
         "CONTEXT7_API_KEY": "YOUR_CONTEXT7_API_KEY_HERE"
       },
@@ -44,21 +52,6 @@
       "type": "http",
       "url": "https://docs.mcp.cloudflare.com/mcp",
       "description": "Cloudflare documentation search"
-    },
-    "cloudflare-workers-builds": {
-      "type": "http",
-      "url": "https://builds.mcp.cloudflare.com/mcp",
-      "description": "Cloudflare Workers builds"
-    },
-    "cloudflare-workers-bindings": {
-      "type": "http",
-      "url": "https://bindings.mcp.cloudflare.com/mcp",
-      "description": "Cloudflare Workers bindings"
-    },
-    "cloudflare-observability": {
-      "type": "http",
-      "url": "https://observability.mcp.cloudflare.com/mcp",
-      "description": "Cloudflare observability/logs"
     },
     "chrome-devtools": {
       "command": "npx",
@@ -120,23 +113,11 @@
       "url": "https://aws-mcp.ap-northeast-1.api.aws/mcp",
       "autoApprove": []
     },
-    "awslabs.aws-documentation-mcp-server": {
-      "command": "uvx",
-      "args": [
-        "awslabs.aws-documentation-mcp-server@latest"
-      ],
-      "env": {
-        "FASTMCP_LOG_LEVEL": "ERROR",
-        "AWS_DOCUMENTATION_PARTITION": "aws",
-        "MCP_USER_AGENT": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
-      },
-      "description": "AWS official documentation search"
-    },
     "apidog": {
       "command": "npx",
       "args": [
         "-y",
-        "apidog-mcp-server@latest",
+        "apidog-mcp-server@0.0.18",
         "--project-id=879860"
       ],
       "env": {
@@ -144,8 +125,8 @@
       }
     },
     "atlassian": {
-      "type": "sse",
-      "url": "https://mcp.atlassian.com/v1/sse"
+      "type": "http",
+      "url": "https://mcp.atlassian.com/v1/mcp"
     }
   },
   "_comments": {
