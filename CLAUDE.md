@@ -52,7 +52,6 @@ The `claude/` directory mirrors `~/.claude/` and contains:
 | `CLAUDE.kingkongshot.md` | "Linus Torvalds" persona for code reviews |
 | `CLAUDE.andrej-karpathy.md` | Karpathy anti-mistake behavioral guidelines |
 | `CLAUDE.enhance-andrej-karpathy.md` | Karpathy 12-rule task template |
-| `RTK.md` | RTK (Rust Token Killer) proxy reference — imported by `CLAUDE.md` via `@RTK.md` |
 | `rules/*.md` | Topic-specific rules (see Rules Files below) |
 | `agents/*.md` | Custom subagent definitions (code-reviewer, backend-architect, database-architect, etc.) |
 | `commands/*.md` | Custom slash commands (e.g. `/code-review`, `/commit-message`, `/golang-code-review`) |
