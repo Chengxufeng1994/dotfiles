@@ -21,7 +21,6 @@ cask "iterm2"
 cask "chatgpt"
 cask "claude"
 cask "claude-code@latest"
-cask "herdr-app"
 cask "openusage"
 
 # Productivity / Storage
